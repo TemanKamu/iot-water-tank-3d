@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-27T11:23:05.846Z",
+  "browser": "158.0.8127.88",
+  "results": [
+    {
+      "name": "calibration and 3D consistency",
+      "status": "PASS"
+    },
+    {
+      "name": "UI thresholds hysteresis extreme jumps",
+      "status": "PASS"
+    },
+    {
+      "name": "sensor error retains values timestamp and history",
+      "status": "PASS"
+    },
+    {
+      "name": "orbit rotation zoom and reset",
+      "status": "PASS"
+    },
+    {
+      "name": "live waits without demo data; adapter accepts real contract",
+      "status": "PASS"
+    },
+    {
+      "name": "desktop responsive bounds",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile layout and slider",
+      "status": "PASS"
+    },
+    {
+      "name": "no browser console errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}
