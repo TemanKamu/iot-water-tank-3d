@@ -12,6 +12,7 @@ Dashboard: https://temankamu.github.io/iot-water-tank-3d/
 - Base path: `/iot-water-tank-3d/` dalam `vite.config.js`.
 - Artifact yang diterbitkan: hanya `dist/`. Model 3D dibuat prosedural di browser, sehingga tidak ada file model eksternal yang perlu diunggah.
 - Workflow: `.github/workflows/deploy.yml`, otomatis setiap push ke main dan dapat dijalankan manual. Action resmi dipatok ke commit SHA.
+- Runner dipatok ke Ubuntu 24.04 karena Playwright 1.56.1 belum mendukung Ubuntu 26.04 yang dipakai `ubuntu-latest` saat publikasi.
 - Izin job build hanya baca repository; job deploy memakai `pages: write` dan `id-token: write`. Tidak memerlukan token atau secret tambahan dalam source.
 
 ## Audit sebelum publikasi — 27 November 2026
